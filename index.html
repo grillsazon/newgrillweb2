@@ -1,0 +1,96 @@
+<!doctype html>
+<html lang="es">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title id="docTitle">Tu Marca - Pedidos</title>
+  <meta name="description" content="Promos, combos, menú y extras. Pide por WhatsApp.">
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+<header class="topbar">
+  <div class="brand">
+    <img src="assets/logo.svg" class="logo" alt="logo">
+    <strong id="brandName">Tu Marca</strong>
+  </div>
+  <nav class="nav">
+    <a href="#promos">Promos</a>
+    <a href="#combos">Combos</a>
+    <a href="#menu">Menú</a>
+    <a href="#bebidas">Bebidas</a>
+    <a href="#extras">Extras</a>
+  </nav>
+  <div class="actions">
+    <input id="search" class="input search" type="search" placeholder="Buscar plato...">
+    <button id="openCart" class="btn">Carrito (<span id="cartCount">0</span>)</button>
+    <a href="admin.html" class="btn ghost" title="Admin (PIN)">Admin</a>
+  </div>
+</header>
+
+<section class="hero">
+  <div class="inner">
+    <h1 id="heroTitle">Sabor al carbón, listo para ti</h1>
+    <p id="heroSub">Haz tu pedido ahora. Entrega o pickup.</p>
+    <a href="#promos" class="btn lg">Ver promos</a>
+  </div>
+</section>
+
+
+<main>
+  <section id="promos" class="section">
+    <h2>Promos</h2>
+    <div class="filters" data-sec="promos"></div>
+    <div id="promosGrid" class="grid"></div>
+  </section>
+  <section id="combos" class="section">
+    <h2>Combos</h2>
+    <div class="filters" data-sec="combos"></div>
+    <div id="combosGrid" class="grid"></div>
+  </section>
+  <section id="menu" class="section">
+    <h2>Menú</h2>
+    <div class="filters" data-sec="menu"></div>
+    <div id="menuGrid" class="grid"></div>
+  </section>
+  <section id="bebidas" class="section">
+    <h2>Bebidas</h2>
+    <div class="filters" data-sec="bebidas"></div>
+    <div id="bebidasGrid" class="grid"></div>
+  </section>
+  <section id="extras" class="section">
+    <h2>Extras</h2>
+    <div class="filters" data-sec="extras"></div>
+    <div id="extrasGrid" class="grid"></div>
+  </section>
+</main>
+
+
+<footer class="footer">
+  <div><strong id="footerBrand">Tu Marca</strong> — Todos los derechos reservados</div>
+  <div class="links">
+    <a id="footerPhone" href="#">Tel: +507 6000-0000</a>
+    <a id="footerInsta" href="#" target="_blank" rel="noopener">Instagram</a>
+    <a id="footerFb" href="#" target="_blank" rel="noopener">Facebook</a>
+  </div>
+</footer>
+
+<!-- Drawer Carrito -->
+<aside id="cart" class="drawer" aria-hidden="true">
+  <header><h3>Tu carrito</h3><button id="closeCart" class="btn ghost" aria-label="Cerrar">&times;</button></header>
+  <div id="cartItems" class="items"></div>
+  <footer>
+    <div class="row"><span>Total</span><strong id="cartTotal">$0.00</strong></div>
+    <button id="checkout" class="btn lg">Pedir por WhatsApp</button>
+    <button id="keepShopping" class="btn ghost">Seguir comprando</button>
+    <small class="note">El carrito se guarda automáticamente.</small>
+  </footer>
+</aside>
+
+<a id="waFloat" class="whatsapp" href="#" target="_blank" rel="noopener" aria-label="WhatsApp">🟢</a>
+
+<script>
+  window.__PIN_DEFAULT__ = "0000"; // puedes cambiarlo en Admin > Ajustes
+</script>
+<script src="publicApp.js"></script>
+</body>
+</html>
